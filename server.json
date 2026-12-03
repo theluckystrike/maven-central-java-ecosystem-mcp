@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/maven-central-java-ecosystem-mcp",
+  "title": "Maven Central Java Ecosystem MCP",
+  "description": "Live Maven Central API for Java artifact search, version history, group IDs, class lookups, and coordinates.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/maven-central-java-ecosystem-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/maven-central-java-ecosystem-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://maven-central-java-ecosystem-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
