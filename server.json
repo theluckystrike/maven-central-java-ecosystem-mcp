@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theluckystrike/maven-central-java-ecosystem-mcp",
   "title": "Maven Central Java Ecosystem MCP",
-  "description": "Live Maven Central API for Java artifact search, version history, group IDs, class lookups, and coordinates.",
+  "description": "Live Maven Central API for Java artifacts, versions, group IDs, classes, and build coords.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/theluckystrike/maven-central-java-ecosystem-mcp",
